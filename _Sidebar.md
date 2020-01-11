@@ -1,3 +1,6 @@
+***
+
+[Mod Template (Boilerplate)](https://github.com/Konijima/GTAV-Override-Framework/tree/master/OverrideBoilerplate)
 
 ***
 
