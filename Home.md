@@ -1,4 +1,4 @@
-## Classes:
+## [Classes](https://github.com/Konijima/GTAV-Override-Framework/wiki/Classes)
   * Ammunation
   * Store
   * ATM
@@ -8,7 +8,7 @@
   * WeaponJson
   * LoadoutJson
 
-## Configs:
+## Configs
   * ConfigBlips
   * ConfigClock
   * ConfigData
@@ -16,19 +16,19 @@
   * ConfigScripts
   * ConfigSettings
 
-## Enums:
+## Enums
   * ClockMode
   * HospitalIds
   * PoliceStationIds
   * SocialClasses
 
-## Functions:
+## Functions
   * Debugger
   * InitPlayer
   * IntroScreen
   * RobPedSequence
 
-## Managers:
+## Managers
   * AmmunationManager
   * AtmManager
   * DateTimeManager
@@ -40,7 +40,7 @@
   * StoreManager
   * TimeScaleManager
 
-## Scripts:
+## Scripts
   * AtmScript
   * ClockTimeScript
   * EconomyScript
@@ -52,14 +52,14 @@
   * TimeScaleScript
   * WaypointToolsScript
 
-## Debug:
+## Debug
   
 
-## Helpers:
+## Helpers
   
 
-## Killscript:
+## Killscript
   
 
-## Override:
+## Override
   
