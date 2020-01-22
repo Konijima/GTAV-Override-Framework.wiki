@@ -8,7 +8,7 @@
   * WeaponJson
   * LoadoutJson
 
-## Configs
+## [Configs](https://github.com/Konijima/GTAV-Override-Framework/wiki/Configs)
   * ConfigBlips
   * ConfigClock
   * ConfigData
