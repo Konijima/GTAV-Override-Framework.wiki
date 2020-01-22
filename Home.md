@@ -16,7 +16,7 @@
   * ConfigScripts
   * ConfigSettings
 
-## Enums
+## [Enums](https://github.com/Konijima/GTAV-Override-Framework/wiki/Enums)
   * ClockMode
   * HospitalIds
   * PoliceStationIds
